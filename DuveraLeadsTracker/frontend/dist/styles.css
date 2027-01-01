@@ -21,3 +21,96 @@
 .extra-fields-details>summary{list-style:none}.extra-fields-details>summary::-webkit-details-marker{display:none}.extra-fields-details[open]>summary svg{transform:rotate(180deg)}
 
 .filter-empty{background:#fffefa;border:1px dashed #dce7da;border-radius:12px;padding:30px;text-align:center;font-size:10px;color:#9aa69a;margin-top:12px}
+
+
+/* DUVÉRA VISUAL REFRESH — readable, editorial, calm */
+:root{
+  font-family:"Inter",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;
+  color:#23352d; background:#f7f8f4;
+  --ink:#23352d;--muted:#69786f;--line:#e4e9e2;--paper:#fff;
+  --bg:#f7f8f4;--deep:#276b4a;--green:#4b9b70;--mint:#b9dfc3;
+  --yellow:#e9bd58;--rose:#cf796d;--shadow:0 14px 40px rgba(31,58,43,.06);
+}
+*,*::before,*::after{font-family:"Inter",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{background:#f7f8f4;color:#23352d;font-size:15px}
+.sidebar{background:#fff;border-right:1px solid #e7ebe5;padding:27px 17px 17px}
+.brand-copy strong{font-family:"Inter",sans-serif;font-size:23px;letter-spacing:-1.1px;color:#1e4934}
+.brand-copy small{font-size:9px;letter-spacing:2.3px}
+.workspace-switch{background:#f6f8f4;border-color:#e8ede6;padding:13px 11px}
+.workspace-switch strong{font-size:13px}.workspace-switch small{font-size:11px}
+.nav-section{font-size:10px;letter-spacing:1.5px}
+.nav-item{height:46px;font-size:13px;border-radius:11px}
+.sidebar-tip{background:#f4f7ef;padding:16px}
+.sidebar-tip strong{font-size:13px}.sidebar-tip p{font-size:11px;line-height:1.65}
+.profile-line strong{font-size:12px}.profile-line small{font-size:10px}
+.topbar{height:72px;padding:0 42px;background:rgba(255,255,255,.92)}
+.breadcrumbs{font-size:12px}.date-chip{font-size:12px;padding:9px 12px}
+.page-wrap{width:min(1380px,100%);padding:38px 42px 58px}
+.eyebrow{font-size:10px;letter-spacing:1.5px}
+.page-heading{margin-bottom:30px}
+.page-heading h1{font-family:"Inter",sans-serif;font-size:35px;letter-spacing:-1.5px;line-height:1.12;color:#203c2c}
+.page-heading p{font-size:14px;line-height:1.6;color:#718076}
+.btn-md{height:43px;padding:0 17px;font-size:12px;border-radius:10px}
+.btn-sm{height:35px;padding:0 12px;font-size:11px}
+.hero-banner{min-height:285px;border-radius:22px;background:linear-gradient(115deg,#204d37 0%,#286b4a 100%);padding:34px 38px;margin-bottom:34px}
+.hero-copy h2{font-family:"Inter",sans-serif;font-size:35px;line-height:1.14;letter-spacing:-1.5px;margin:16px 0 10px}
+.hero-copy>p{font-size:14px;line-height:1.6;color:#e0eee3}
+.badge{font-size:10px;padding:6px 10px}
+.hero-progress-label{font-size:11px}.hero-link{font-size:12px}
+.section-title-row h2{font-family:"Inter",sans-serif;font-size:18px;letter-spacing:-.4px}
+.section-title-row p{font-size:12px}.text-link{font-size:12px}
+.goal-grid{gap:15px}.goal-card{padding:19px;border-radius:16px}
+.goal-value{font-family:"Inter",sans-serif;font-size:31px;letter-spacing:-1.2px}
+.goal-value span{font-size:14px}.goal-card h3{font-size:13px}
+.goal-card p{font-size:11px;white-space:normal;line-height:1.5}
+.stat-strip{padding:16px 19px;border-radius:16px}
+.stat-mini strong{font-family:"Inter",sans-serif;font-size:18px}
+.stat-mini small{font-size:11px;white-space:normal}
+.panel{padding:20px 21px;border-radius:16px}
+.panel-head h3{font-family:"Inter",sans-serif;font-size:15px}
+.panel-head p{font-size:11px}.task-category{font-size:10px}
+.daily-panel h4{font-family:"Inter",sans-serif;font-size:16px}
+.task-description{font-size:12px;line-height:1.7}
+.check-task{font-size:11px;padding:10px 12px}
+.followup-name strong{font-size:12px}.followup-name small{font-size:10px}
+.followup-date{font-size:10px}.followup-date small{font-size:10px}
+.recent-table-head{font-size:9px}.person-cell strong{font-size:12px}
+.muted-cell{font-size:11px}.muted-cell small{font-size:10px}
+.empty-state h3{font-family:"Inter",sans-serif;font-size:15px}
+.empty-state p{font-size:11px;line-height:1.7}
+.contacts-grid{gap:15px}.contact-card{padding:19px;border-radius:16px}
+.contact-card h3{font-family:"Inter",sans-serif;font-size:15px}
+.contact-card>p{font-size:11px}.contact-meta span{font-size:11px}
+.contact-card-bottom{font-size:10px}
+.list-summary>div:first-child{font-size:12px}
+.list-summary>div:first-child strong{font-size:22px}
+.search-box{height:41px;min-width:250px}.search-box input{font-size:12px}
+.list-tools select,.ambassador-row select{height:41px;font-size:12px}
+.followup-intro{padding:18px 20px;border-radius:15px}
+.followup-intro strong{font-family:"Inter",sans-serif;font-size:14px}
+.followup-intro p{font-size:12px;line-height:1.7}
+.followup-group{padding:18px;border-radius:15px}
+.followup-group-head h3{font-family:"Inter",sans-serif;font-size:14px}
+.footer{font-size:10px;padding-bottom:22px}
+input,select,textarea{font-size:13px}
+button{letter-spacing:0}
+:focus-visible{outline-color:rgba(55,130,83,.38)}
+@media(max-width:900px){
+ .page-wrap{padding:27px 22px 42px}
+ .topbar{padding:0 22px}
+ .page-heading h1{font-size:31px}
+ .hero-banner{padding:27px 25px}
+ .hero-copy h2{font-size:30px}
+}
+@media(max-width:600px){
+ .page-wrap{padding:23px 16px 36px}
+ .topbar{padding:0 16px}
+ .page-heading{align-items:flex-start;flex-direction:column}
+ .page-heading h1{font-size:29px}
+ .hero-banner{min-height:265px;padding:24px 21px}
+ .hero-copy{width:70%}
+ .hero-copy h2{font-size:27px}
+ .goal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stat-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .contacts-grid{grid-template-columns:1fr}
+}
